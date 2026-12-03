@@ -10,3 +10,4 @@ __pycache__/
 .aws/
 inspect-lab2.sh
 .venv
+docs/lab7-numbers.md
